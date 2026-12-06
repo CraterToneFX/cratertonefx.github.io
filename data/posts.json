@@ -2,7 +2,7 @@
        {
     "title": "Fuzz-box",
     "slug": "Fuzz-box",
-    "category": "Fuzz",
+    "category": "fuzz",
     "date": "2026-12-06",
     "excerpt": "Red Circuits Fuzz-box",
     "url": "/posts/fuzzbox.html"
